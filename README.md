@@ -36,7 +36,7 @@ Use DevForge to help an AI agent:
 
 ## 2. What is included?
 
-The current catalog contains **16 substantive skills across 8 categories**. This is the initial foundation release, not the final 150+ roadmap. Only skills that have actually been written and cataloged are counted.
+The current catalog contains **76 substantive skills across 20 categories**. This is the initial foundation release, not the final 150+ roadmap. Only skills that have actually been written and cataloged are counted.
 
 | Category | Skills | What they help with |
 |---|---:|---|
@@ -48,7 +48,7 @@ The current catalog contains **16 substantive skills across 8 categories**. This
 | Quality Engineering | 2 | Testing strategy and performance engineering |
 | CLI Automation | 1 | Linux and Termux command-line tools |
 | Documentation | 1 | README, technical guides and runbooks |
-| **Total** | **16** | **8 categories** |
+| **Total** | **76** | **20 categories** |
 
 ### Complete skill directory
 
@@ -129,6 +129,144 @@ The current catalog contains **16 substantive skills across 8 categories**. This
 | Skill | Use it for |
 |---|---|
 | [technical-documentation](skills/documentation/technical-documentation/SKILL.md) | README files, setup guides, API docs and operational runbooks |
+
+</details>
+
+
+
+### Additional all-in-one skill categories
+
+The expanded library now includes these additional domains:
+
+<details>
+<summary><strong>Creative Media — 8 skills</strong></summary>
+
+- [video-generation](skills/creative-media/video-generation/SKILL.md) — Plan AI text-to-video and image-to-video workflows with shot continuity and render validation.
+- [cinematic-prompting](skills/creative-media/cinematic-prompting/SKILL.md) — Write cinematic prompts using camera grammar, lighting, composition and visual continuity.
+- [storyboard-design](skills/creative-media/storyboard-design/SKILL.md) — Convert scripts and concepts into production-ready storyboards and shot lists.
+- [video-editing](skills/creative-media/video-editing/SKILL.md) — Plan and review edits for pacing, continuity, clarity and delivery quality.
+- [motion-graphics](skills/creative-media/motion-graphics/SKILL.md) — Design purposeful motion graphics, titles and animated explainers.
+- [character-consistency](skills/creative-media/character-consistency/SKILL.md) — Maintain recognizable characters across generated images and video scenes.
+- [audio-production](skills/creative-media/audio-production/SKILL.md) — Plan dialogue, voice-over, music and sound design for clear media.
+- [short-form-content](skills/creative-media/short-form-content/SKILL.md) — Create platform-native vertical videos for Reels, Shorts and TikTok.
+
+</details>
+
+<details>
+<summary><strong>Design Product — 6 skills</strong></summary>
+
+- [ui-ux-design](skills/design-product/ui-ux-design/SKILL.md) — Research user needs and design usable end-to-end digital experiences.
+- [design-systems](skills/design-product/design-systems/SKILL.md) — Create scalable design systems with tokens, components and governance.
+- [brand-identity](skills/design-product/brand-identity/SKILL.md) — Build coherent brand identity systems across touchpoints.
+- [graphic-design](skills/design-product/graphic-design/SKILL.md) — Create clear visual communication for editorial, social and marketing assets.
+- [accessibility-audit](skills/design-product/accessibility-audit/SKILL.md) — Audit digital products against practical accessibility requirements.
+- [prototyping](skills/design-product/prototyping/SKILL.md) — Turn product ideas into testable interactive prototypes.
+
+</details>
+
+<details>
+<summary><strong>Business Growth — 7 skills</strong></summary>
+
+- [product-management](skills/business-growth/product-management/SKILL.md) — Manage product discovery, prioritization and delivery around measurable outcomes.
+- [market-research](skills/business-growth/market-research/SKILL.md) — Conduct structured market and competitor research with evidence controls.
+- [seo-strategy](skills/business-growth/seo-strategy/SKILL.md) — Plan ethical search optimization around intent and useful content.
+- [content-strategy](skills/business-growth/content-strategy/SKILL.md) — Build editorial systems aligned with audience needs and business goals.
+- [copywriting](skills/business-growth/copywriting/SKILL.md) — Write persuasive, clear copy grounded in audience insight and verifiable claims.
+- [sales-enablement](skills/business-growth/sales-enablement/SKILL.md) — Create ethical sales materials and repeatable discovery workflows.
+- [customer-support-operations](skills/business-growth/customer-support-operations/SKILL.md) — Design consistent support workflows that resolve customer issues.
+
+</details>
+
+<details>
+<summary><strong>Data Analytics — 5 skills</strong></summary>
+
+- [data-analysis](skills/data-analytics/data-analysis/SKILL.md) — Analyze datasets with reproducible methods and decision-focused conclusions.
+- [data-visualization](skills/data-analytics/data-visualization/SKILL.md) — Design charts and dashboards that communicate accurate insights.
+- [spreadsheet-engineering](skills/data-analytics/spreadsheet-engineering/SKILL.md) — Build reliable spreadsheets for analysis, operations and planning.
+- [business-intelligence](skills/data-analytics/business-intelligence/SKILL.md) — Design trusted metrics, semantic layers and decision dashboards.
+- [data-engineering](skills/data-analytics/data-engineering/SKILL.md) — Build dependable data pipelines from ingestion to governed datasets.
+
+</details>
+
+<details>
+<summary><strong>Mobile Development — 4 skills</strong></summary>
+
+- [android-development](skills/mobile-development/android-development/SKILL.md) — Build maintainable Android applications with lifecycle-aware UX.
+- [ios-development](skills/mobile-development/ios-development/SKILL.md) — Build native iOS applications with platform conventions and lifecycle resilience.
+- [react-native-development](skills/mobile-development/react-native-development/SKILL.md) — Develop cross-platform React Native apps with reliable native integration.
+- [flutter-development](skills/mobile-development/flutter-development/SKILL.md) — Build Flutter applications with maintainable widget architecture.
+
+</details>
+
+<details>
+<summary><strong>Cloud Platform — 6 skills</strong></summary>
+
+- [cloud-architecture](skills/cloud-platform/cloud-architecture/SKILL.md) — Design secure, resilient and cost-aware cloud systems.
+- [container-engineering](skills/cloud-platform/container-engineering/SKILL.md) — Create secure and reproducible container images and workflows.
+- [kubernetes-operations](skills/cloud-platform/kubernetes-operations/SKILL.md) — Operate Kubernetes workloads with safe deployment and recovery.
+- [infrastructure-as-code](skills/cloud-platform/infrastructure-as-code/SKILL.md) — Manage infrastructure through reviewable and repeatable code.
+- [observability-engineering](skills/cloud-platform/observability-engineering/SKILL.md) — Instrument systems to detect, understand and resolve failures.
+- [site-reliability-engineering](skills/cloud-platform/site-reliability-engineering/SKILL.md) — Improve service reliability through measurable operational practices.
+
+</details>
+
+<details>
+<summary><strong>Programming Languages — 5 skills</strong></summary>
+
+- [python-engineering](skills/programming-languages/python-engineering/SKILL.md) — Build idiomatic, typed and tested Python applications and packages.
+- [typescript-engineering](skills/programming-languages/typescript-engineering/SKILL.md) — Design robust TypeScript systems with sound types and runtime validation.
+- [go-engineering](skills/programming-languages/go-engineering/SKILL.md) — Build simple, concurrent and observable Go services and tools.
+- [rust-engineering](skills/programming-languages/rust-engineering/SKILL.md) — Develop memory-safe Rust applications with clear ownership and error boundaries.
+- [java-engineering](skills/programming-languages/java-engineering/SKILL.md) — Build maintainable Java services with predictable runtime behavior.
+
+</details>
+
+<details>
+<summary><strong>Writing Communication — 5 skills</strong></summary>
+
+- [technical-writing](skills/writing-communication/technical-writing/SKILL.md) — Produce accurate documentation for technical and non-technical readers.
+- [creative-writing](skills/writing-communication/creative-writing/SKILL.md) — Develop original narrative writing with coherent voice and structure.
+- [presentation-design](skills/writing-communication/presentation-design/SKILL.md) — Create persuasive presentations that support a clear audience decision.
+- [professional-communication](skills/writing-communication/professional-communication/SKILL.md) — Draft clear workplace messages, emails and stakeholder updates.
+- [resume-career](skills/writing-communication/resume-career/SKILL.md) — Improve resumes, portfolios and interview preparation using real evidence.
+
+</details>
+
+<details>
+<summary><strong>Education Research — 4 skills</strong></summary>
+
+- [learning-design](skills/education-research/learning-design/SKILL.md) — Design structured learning paths and practice that build durable understanding.
+- [research-synthesis](skills/education-research/research-synthesis/SKILL.md) — Synthesize sources into traceable, balanced research briefs.
+- [fact-checking](skills/education-research/fact-checking/SKILL.md) — Verify factual claims and identify misleading or unsupported statements.
+- [language-learning](skills/education-research/language-learning/SKILL.md) — Create practical language-learning activities with feedback and progression.
+
+</details>
+
+<details>
+<summary><strong>Automation Productivity — 4 skills</strong></summary>
+
+- [workflow-automation](skills/automation-productivity/workflow-automation/SKILL.md) — Automate repeatable workflows while preserving observability and human control.
+- [project-management](skills/automation-productivity/project-management/SKILL.md) — Plan delivery with clear scope, ownership, dependencies and risk visibility.
+- [knowledge-management](skills/automation-productivity/knowledge-management/SKILL.md) — Organize team knowledge so information remains findable and current.
+- [no-code-automation](skills/automation-productivity/no-code-automation/SKILL.md) — Design reliable low-code integrations without hidden operational risk.
+
+</details>
+
+<details>
+<summary><strong>Finance Operations — 3 skills</strong></summary>
+
+- [financial-modeling](skills/finance-operations/financial-modeling/SKILL.md) — Build transparent scenario models for planning and decision support.
+- [budget-planning](skills/finance-operations/budget-planning/SKILL.md) — Create practical budgets and cash-flow plans with explicit assumptions.
+- [operations-management](skills/finance-operations/operations-management/SKILL.md) — Improve repeatable business operations and service delivery.
+
+</details>
+
+<details>
+<summary><strong>Privacy Governance — 3 skills</strong></summary>
+
+- [privacy-engineering](skills/privacy-governance/privacy-engineering/SKILL.md) — Build privacy protections into product data flows and operations.
+- [threat-modeling](skills/privacy-governance/threat-modeling/SKILL.md) — Identify and prioritize security threats before implementation or release.
+- [incident-response](skills/privacy-governance/incident-response/SKILL.md) — Coordinate safe, evidence-preserving responses to security or service incidents.
 
 </details>
 
@@ -362,7 +500,7 @@ See [SECURITY.md](SECURITY.md) for the security policy.
 
 ## 9. Limitations of this release
 
-- The collection currently contains 16 skills; the 150+ target is a roadmap, not a current feature count.
+- The collection currently contains 76 skills across 20 categories.
 - There is no automated installer, package manager, web dashboard or skill marketplace yet.
 - Client discovery paths and automatic activation differ; some clients may require manual copying or adaptation.
 - Skills provide instructions, not guaranteed correctness, model capabilities or execution permissions.
