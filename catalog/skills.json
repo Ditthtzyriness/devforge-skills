@@ -1,8 +1,8 @@
 {
   "name": "DevForge Skills",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "format": "Agent Skills",
-  "skillCount": 16,
+  "skillCount": 76,
   "categories": [
     "software-engineering",
     "web-development",
@@ -11,7 +11,19 @@
     "ai-engineering",
     "quality-engineering",
     "cli-automation",
-    "documentation"
+    "documentation",
+    "creative-media",
+    "design-product",
+    "business-growth",
+    "data-analytics",
+    "mobile-development",
+    "cloud-platform",
+    "programming-languages",
+    "writing-communication",
+    "education-research",
+    "automation-productivity",
+    "finance-operations",
+    "privacy-governance"
   ],
   "skills": [
     {
@@ -109,6 +121,366 @@
       "category": "documentation",
       "path": "skills/documentation/technical-documentation/SKILL.md",
       "description": "Write accurate, task-oriented developer and operator documentation."
+    },
+    {
+      "name": "video-generation",
+      "category": "creative-media",
+      "path": "skills/creative-media/video-generation/SKILL.md",
+      "description": "Plan AI text-to-video and image-to-video workflows with shot continuity and render validation."
+    },
+    {
+      "name": "cinematic-prompting",
+      "category": "creative-media",
+      "path": "skills/creative-media/cinematic-prompting/SKILL.md",
+      "description": "Write cinematic prompts using camera grammar, lighting, composition and visual continuity."
+    },
+    {
+      "name": "storyboard-design",
+      "category": "creative-media",
+      "path": "skills/creative-media/storyboard-design/SKILL.md",
+      "description": "Convert scripts and concepts into production-ready storyboards and shot lists."
+    },
+    {
+      "name": "video-editing",
+      "category": "creative-media",
+      "path": "skills/creative-media/video-editing/SKILL.md",
+      "description": "Plan and review edits for pacing, continuity, clarity and delivery quality."
+    },
+    {
+      "name": "motion-graphics",
+      "category": "creative-media",
+      "path": "skills/creative-media/motion-graphics/SKILL.md",
+      "description": "Design purposeful motion graphics, titles and animated explainers."
+    },
+    {
+      "name": "character-consistency",
+      "category": "creative-media",
+      "path": "skills/creative-media/character-consistency/SKILL.md",
+      "description": "Maintain recognizable characters across generated images and video scenes."
+    },
+    {
+      "name": "audio-production",
+      "category": "creative-media",
+      "path": "skills/creative-media/audio-production/SKILL.md",
+      "description": "Plan dialogue, voice-over, music and sound design for clear media."
+    },
+    {
+      "name": "short-form-content",
+      "category": "creative-media",
+      "path": "skills/creative-media/short-form-content/SKILL.md",
+      "description": "Create platform-native vertical videos for Reels, Shorts and TikTok."
+    },
+    {
+      "name": "ui-ux-design",
+      "category": "design-product",
+      "path": "skills/design-product/ui-ux-design/SKILL.md",
+      "description": "Research user needs and design usable end-to-end digital experiences."
+    },
+    {
+      "name": "design-systems",
+      "category": "design-product",
+      "path": "skills/design-product/design-systems/SKILL.md",
+      "description": "Create scalable design systems with tokens, components and governance."
+    },
+    {
+      "name": "brand-identity",
+      "category": "design-product",
+      "path": "skills/design-product/brand-identity/SKILL.md",
+      "description": "Build coherent brand identity systems across touchpoints."
+    },
+    {
+      "name": "graphic-design",
+      "category": "design-product",
+      "path": "skills/design-product/graphic-design/SKILL.md",
+      "description": "Create clear visual communication for editorial, social and marketing assets."
+    },
+    {
+      "name": "accessibility-audit",
+      "category": "design-product",
+      "path": "skills/design-product/accessibility-audit/SKILL.md",
+      "description": "Audit digital products against practical accessibility requirements."
+    },
+    {
+      "name": "prototyping",
+      "category": "design-product",
+      "path": "skills/design-product/prototyping/SKILL.md",
+      "description": "Turn product ideas into testable interactive prototypes."
+    },
+    {
+      "name": "product-management",
+      "category": "business-growth",
+      "path": "skills/business-growth/product-management/SKILL.md",
+      "description": "Manage product discovery, prioritization and delivery around measurable outcomes."
+    },
+    {
+      "name": "market-research",
+      "category": "business-growth",
+      "path": "skills/business-growth/market-research/SKILL.md",
+      "description": "Conduct structured market and competitor research with evidence controls."
+    },
+    {
+      "name": "seo-strategy",
+      "category": "business-growth",
+      "path": "skills/business-growth/seo-strategy/SKILL.md",
+      "description": "Plan ethical search optimization around intent and useful content."
+    },
+    {
+      "name": "content-strategy",
+      "category": "business-growth",
+      "path": "skills/business-growth/content-strategy/SKILL.md",
+      "description": "Build editorial systems aligned with audience needs and business goals."
+    },
+    {
+      "name": "copywriting",
+      "category": "business-growth",
+      "path": "skills/business-growth/copywriting/SKILL.md",
+      "description": "Write persuasive, clear copy grounded in audience insight and verifiable claims."
+    },
+    {
+      "name": "sales-enablement",
+      "category": "business-growth",
+      "path": "skills/business-growth/sales-enablement/SKILL.md",
+      "description": "Create ethical sales materials and repeatable discovery workflows."
+    },
+    {
+      "name": "customer-support-operations",
+      "category": "business-growth",
+      "path": "skills/business-growth/customer-support-operations/SKILL.md",
+      "description": "Design consistent support workflows that resolve customer issues."
+    },
+    {
+      "name": "data-analysis",
+      "category": "data-analytics",
+      "path": "skills/data-analytics/data-analysis/SKILL.md",
+      "description": "Analyze datasets with reproducible methods and decision-focused conclusions."
+    },
+    {
+      "name": "data-visualization",
+      "category": "data-analytics",
+      "path": "skills/data-analytics/data-visualization/SKILL.md",
+      "description": "Design charts and dashboards that communicate accurate insights."
+    },
+    {
+      "name": "spreadsheet-engineering",
+      "category": "data-analytics",
+      "path": "skills/data-analytics/spreadsheet-engineering/SKILL.md",
+      "description": "Build reliable spreadsheets for analysis, operations and planning."
+    },
+    {
+      "name": "business-intelligence",
+      "category": "data-analytics",
+      "path": "skills/data-analytics/business-intelligence/SKILL.md",
+      "description": "Design trusted metrics, semantic layers and decision dashboards."
+    },
+    {
+      "name": "data-engineering",
+      "category": "data-analytics",
+      "path": "skills/data-analytics/data-engineering/SKILL.md",
+      "description": "Build dependable data pipelines from ingestion to governed datasets."
+    },
+    {
+      "name": "android-development",
+      "category": "mobile-development",
+      "path": "skills/mobile-development/android-development/SKILL.md",
+      "description": "Build maintainable Android applications with lifecycle-aware UX."
+    },
+    {
+      "name": "ios-development",
+      "category": "mobile-development",
+      "path": "skills/mobile-development/ios-development/SKILL.md",
+      "description": "Build native iOS applications with platform conventions and lifecycle resilience."
+    },
+    {
+      "name": "react-native-development",
+      "category": "mobile-development",
+      "path": "skills/mobile-development/react-native-development/SKILL.md",
+      "description": "Develop cross-platform React Native apps with reliable native integration."
+    },
+    {
+      "name": "flutter-development",
+      "category": "mobile-development",
+      "path": "skills/mobile-development/flutter-development/SKILL.md",
+      "description": "Build Flutter applications with maintainable widget architecture."
+    },
+    {
+      "name": "cloud-architecture",
+      "category": "cloud-platform",
+      "path": "skills/cloud-platform/cloud-architecture/SKILL.md",
+      "description": "Design secure, resilient and cost-aware cloud systems."
+    },
+    {
+      "name": "container-engineering",
+      "category": "cloud-platform",
+      "path": "skills/cloud-platform/container-engineering/SKILL.md",
+      "description": "Create secure and reproducible container images and workflows."
+    },
+    {
+      "name": "kubernetes-operations",
+      "category": "cloud-platform",
+      "path": "skills/cloud-platform/kubernetes-operations/SKILL.md",
+      "description": "Operate Kubernetes workloads with safe deployment and recovery."
+    },
+    {
+      "name": "infrastructure-as-code",
+      "category": "cloud-platform",
+      "path": "skills/cloud-platform/infrastructure-as-code/SKILL.md",
+      "description": "Manage infrastructure through reviewable and repeatable code."
+    },
+    {
+      "name": "observability-engineering",
+      "category": "cloud-platform",
+      "path": "skills/cloud-platform/observability-engineering/SKILL.md",
+      "description": "Instrument systems to detect, understand and resolve failures."
+    },
+    {
+      "name": "site-reliability-engineering",
+      "category": "cloud-platform",
+      "path": "skills/cloud-platform/site-reliability-engineering/SKILL.md",
+      "description": "Improve service reliability through measurable operational practices."
+    },
+    {
+      "name": "python-engineering",
+      "category": "programming-languages",
+      "path": "skills/programming-languages/python-engineering/SKILL.md",
+      "description": "Build idiomatic, typed and tested Python applications and packages."
+    },
+    {
+      "name": "typescript-engineering",
+      "category": "programming-languages",
+      "path": "skills/programming-languages/typescript-engineering/SKILL.md",
+      "description": "Design robust TypeScript systems with sound types and runtime validation."
+    },
+    {
+      "name": "go-engineering",
+      "category": "programming-languages",
+      "path": "skills/programming-languages/go-engineering/SKILL.md",
+      "description": "Build simple, concurrent and observable Go services and tools."
+    },
+    {
+      "name": "rust-engineering",
+      "category": "programming-languages",
+      "path": "skills/programming-languages/rust-engineering/SKILL.md",
+      "description": "Develop memory-safe Rust applications with clear ownership and error boundaries."
+    },
+    {
+      "name": "java-engineering",
+      "category": "programming-languages",
+      "path": "skills/programming-languages/java-engineering/SKILL.md",
+      "description": "Build maintainable Java services with predictable runtime behavior."
+    },
+    {
+      "name": "technical-writing",
+      "category": "writing-communication",
+      "path": "skills/writing-communication/technical-writing/SKILL.md",
+      "description": "Produce accurate documentation for technical and non-technical readers."
+    },
+    {
+      "name": "creative-writing",
+      "category": "writing-communication",
+      "path": "skills/writing-communication/creative-writing/SKILL.md",
+      "description": "Develop original narrative writing with coherent voice and structure."
+    },
+    {
+      "name": "presentation-design",
+      "category": "writing-communication",
+      "path": "skills/writing-communication/presentation-design/SKILL.md",
+      "description": "Create persuasive presentations that support a clear audience decision."
+    },
+    {
+      "name": "professional-communication",
+      "category": "writing-communication",
+      "path": "skills/writing-communication/professional-communication/SKILL.md",
+      "description": "Draft clear workplace messages, emails and stakeholder updates."
+    },
+    {
+      "name": "resume-career",
+      "category": "writing-communication",
+      "path": "skills/writing-communication/resume-career/SKILL.md",
+      "description": "Improve resumes, portfolios and interview preparation using real evidence."
+    },
+    {
+      "name": "learning-design",
+      "category": "education-research",
+      "path": "skills/education-research/learning-design/SKILL.md",
+      "description": "Design structured learning paths and practice that build durable understanding."
+    },
+    {
+      "name": "research-synthesis",
+      "category": "education-research",
+      "path": "skills/education-research/research-synthesis/SKILL.md",
+      "description": "Synthesize sources into traceable, balanced research briefs."
+    },
+    {
+      "name": "fact-checking",
+      "category": "education-research",
+      "path": "skills/education-research/fact-checking/SKILL.md",
+      "description": "Verify factual claims and identify misleading or unsupported statements."
+    },
+    {
+      "name": "language-learning",
+      "category": "education-research",
+      "path": "skills/education-research/language-learning/SKILL.md",
+      "description": "Create practical language-learning activities with feedback and progression."
+    },
+    {
+      "name": "workflow-automation",
+      "category": "automation-productivity",
+      "path": "skills/automation-productivity/workflow-automation/SKILL.md",
+      "description": "Automate repeatable workflows while preserving observability and human control."
+    },
+    {
+      "name": "project-management",
+      "category": "automation-productivity",
+      "path": "skills/automation-productivity/project-management/SKILL.md",
+      "description": "Plan delivery with clear scope, ownership, dependencies and risk visibility."
+    },
+    {
+      "name": "knowledge-management",
+      "category": "automation-productivity",
+      "path": "skills/automation-productivity/knowledge-management/SKILL.md",
+      "description": "Organize team knowledge so information remains findable and current."
+    },
+    {
+      "name": "no-code-automation",
+      "category": "automation-productivity",
+      "path": "skills/automation-productivity/no-code-automation/SKILL.md",
+      "description": "Design reliable low-code integrations without hidden operational risk."
+    },
+    {
+      "name": "financial-modeling",
+      "category": "finance-operations",
+      "path": "skills/finance-operations/financial-modeling/SKILL.md",
+      "description": "Build transparent scenario models for planning and decision support."
+    },
+    {
+      "name": "budget-planning",
+      "category": "finance-operations",
+      "path": "skills/finance-operations/budget-planning/SKILL.md",
+      "description": "Create practical budgets and cash-flow plans with explicit assumptions."
+    },
+    {
+      "name": "operations-management",
+      "category": "finance-operations",
+      "path": "skills/finance-operations/operations-management/SKILL.md",
+      "description": "Improve repeatable business operations and service delivery."
+    },
+    {
+      "name": "privacy-engineering",
+      "category": "privacy-governance",
+      "path": "skills/privacy-governance/privacy-engineering/SKILL.md",
+      "description": "Build privacy protections into product data flows and operations."
+    },
+    {
+      "name": "threat-modeling",
+      "category": "privacy-governance",
+      "path": "skills/privacy-governance/threat-modeling/SKILL.md",
+      "description": "Identify and prioritize security threats before implementation or release."
+    },
+    {
+      "name": "incident-response",
+      "category": "privacy-governance",
+      "path": "skills/privacy-governance/incident-response/SKILL.md",
+      "description": "Coordinate safe, evidence-preserving responses to security or service incidents."
     }
   ]
 }
