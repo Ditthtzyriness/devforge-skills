@@ -27,7 +27,7 @@ function option(args, key) {
   return args[i + 1];
 }
 function positional(args) {
-  return args.filter((value, i) => !value.startsWith("--") && args[i - 1] !== "--target" && args[i - 1] !== "--category");
+  return args.filter((value, i) => (value === "--all" || !value.startsWith("--")) && args[i - 1] !== "--target" && args[i - 1] !== "--category");
 }
 function show(items) {
   if (!items.length) { console.log("No matching skills found."); return; }

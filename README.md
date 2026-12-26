@@ -434,6 +434,30 @@ Include --help, safe defaults, clear errors and installation steps.
 
 You can also let a compatible agent select a skill automatically by describing the task clearly. Automatic selection depends on that client's skill-discovery implementation.
 
+## DevForge CLI
+
+The repository includes a dependency-free CLI (Node.js 18+) to manage the full collection.
+
+```sh
+# Run directly from the cloned repository
+node bin/devforge.mjs list
+node bin/devforge.mjs search video
+node bin/devforge.mjs info video-generation
+
+# Install one skill or the complete collection
+node bin/devforge.mjs install video-generation --target claude
+node bin/devforge.mjs install --all --target agents
+
+# Refresh or remove installed skills
+node bin/devforge.mjs update --target claude
+node bin/devforge.mjs remove video-generation --target claude
+
+# Validate the bundled collection
+node bin/devforge.mjs validate
+```
+
+Target aliases: `agents`/`codex` use `.agents/skills`, `claude` uses `.claude/skills`, and `cursor` uses `.cursor/skills`. A custom path can also be supplied. The `update` command overwrites installed copies, so back up local edits first. See [CLI installation and command reference](docs/installation.md).
+
 ## 6. Validation and quality checks
 
 DevForge includes a dependency-free Node.js validator. It checks that skill files have frontmatter, valid names and descriptions, matching directory names, and a substantive instruction body.
