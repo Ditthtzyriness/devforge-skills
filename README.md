@@ -299,7 +299,7 @@ Not every AI client discovers skills in the same way. Installation paths and sup
 
 ## 4. Installation
 
-There is currently **no one-command installer** in this release. Install skills by cloning the repository and copying the skill folders into a directory supported by your AI client.
+DevForge includes a dependency-free Node.js CLI for searching, inspecting, installing, updating, removing and validating skills. Manual copying remains available too.
 
 ### Requirements
 
@@ -501,7 +501,7 @@ See [SECURITY.md](SECURITY.md) for the security policy.
 ## 9. Limitations of this release
 
 - The collection currently contains 76 skills across 20 categories.
-- There is no automated installer, package manager, web dashboard or skill marketplace yet.
+- There is no web dashboard or skill marketplace yet. The CLI is a local skill manager; it does not grant AI clients new capabilities.
 - Client discovery paths and automatic activation differ; some clients may require manual copying or adaptation.
 - Skills provide instructions, not guaranteed correctness, model capabilities or execution permissions.
 - The validator checks basic format and content length, not semantic quality or runtime behavior.
@@ -510,7 +510,7 @@ See [SECURITY.md](SECURITY.md) for the security policy.
 
 The collection is intended to grow across additional engineering domains, including JavaScript/TypeScript, Python, React/Next.js, mobile development, cloud architecture, containers, observability, advanced testing, automation, MCP and additional defensive security workflows.
 
-Future tooling may include a searchable CLI, installer/adapters, richer metadata, skill linting and expanded automated quality checks. These are planned items and are not claimed as implemented in this release.
+Future tooling may include richer client adapters, a web catalog, skill linting and expanded automated quality checks.
 
 ## 11. Contributing
 

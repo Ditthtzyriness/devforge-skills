@@ -1,0 +1,26 @@
+{
+  "name": "devforge-skills",
+  "version": "0.3.0",
+  "description": "All-in-one Agent Skills library and dependency-free CLI manager",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "devforge": "./bin/devforge.mjs"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "catalog/",
+    "skills/",
+    "scripts/",
+    "docs/"
+  ],
+  "scripts": {
+    "validate": "node scripts/validate-skills.mjs",
+    "test": "node --test",
+    "check": "npm run validate && npm test"
+  },
+  "license": "MIT"
+}
