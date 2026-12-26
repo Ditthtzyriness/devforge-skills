@@ -1,5 +1,114 @@
 {
   "name": "DevForge Skills",
   "version": "0.1.0",
-  "skills": []
+  "format": "Agent Skills",
+  "skillCount": 16,
+  "categories": [
+    "software-engineering",
+    "web-development",
+    "data-infrastructure",
+    "cybersecurity",
+    "ai-engineering",
+    "quality-engineering",
+    "cli-automation",
+    "documentation"
+  ],
+  "skills": [
+    {
+      "name": "architecture-design",
+      "category": "software-engineering",
+      "path": "skills/software-engineering/architecture-design/SKILL.md",
+      "description": "Design and evaluate maintainable software architecture using explicit constraints, boundaries, quality attributes and trade-offs."
+    },
+    {
+      "name": "clean-code-review",
+      "category": "software-engineering",
+      "path": "skills/software-engineering/clean-code-review/SKILL.md",
+      "description": "Review code changes for correctness, security, maintainability and consistency."
+    },
+    {
+      "name": "debugging-workflow",
+      "category": "software-engineering",
+      "path": "skills/software-engineering/debugging-workflow/SKILL.md",
+      "description": "Diagnose software defects using reproducible evidence, logs, traces and controlled experiments."
+    },
+    {
+      "name": "refactoring-safe",
+      "category": "software-engineering",
+      "path": "skills/software-engineering/refactoring-safe/SKILL.md",
+      "description": "Improve code structure while preserving externally observable behavior."
+    },
+    {
+      "name": "frontend-engineering",
+      "category": "web-development",
+      "path": "skills/web-development/frontend-engineering/SKILL.md",
+      "description": "Build accessible, responsive and resilient frontend interfaces."
+    },
+    {
+      "name": "backend-api-engineering",
+      "category": "web-development",
+      "path": "skills/web-development/backend-api-engineering/SKILL.md",
+      "description": "Design, implement and validate reliable HTTP APIs and backend services."
+    },
+    {
+      "name": "database-engineering",
+      "category": "data-infrastructure",
+      "path": "skills/data-infrastructure/database-engineering/SKILL.md",
+      "description": "Design and maintain databases with integrity, predictable queries and safe migrations."
+    },
+    {
+      "name": "secure-code-review",
+      "category": "cybersecurity",
+      "path": "skills/cybersecurity/secure-code-review/SKILL.md",
+      "description": "Find and prioritize security weaknesses in source code defensively."
+    },
+    {
+      "name": "web-security-testing",
+      "category": "cybersecurity",
+      "path": "skills/cybersecurity/web-security-testing/SKILL.md",
+      "description": "Plan authorized, scoped web application security tests and verify remediation."
+    },
+    {
+      "name": "llm-application-engineering",
+      "category": "ai-engineering",
+      "path": "skills/ai-engineering/llm-application-engineering/SKILL.md",
+      "description": "Build reliable LLM-powered application features with evaluations and safeguards."
+    },
+    {
+      "name": "rag-engineering",
+      "category": "ai-engineering",
+      "path": "skills/ai-engineering/rag-engineering/SKILL.md",
+      "description": "Design and evaluate retrieval-augmented generation pipelines."
+    },
+    {
+      "name": "testing-strategy",
+      "category": "quality-engineering",
+      "path": "skills/quality-engineering/testing-strategy/SKILL.md",
+      "description": "Create a risk-based testing plan with layered automated tests."
+    },
+    {
+      "name": "performance-engineering",
+      "category": "quality-engineering",
+      "path": "skills/quality-engineering/performance-engineering/SKILL.md",
+      "description": "Measure, diagnose and improve application performance."
+    },
+    {
+      "name": "devops-ci-cd",
+      "category": "data-infrastructure",
+      "path": "skills/data-infrastructure/devops-ci-cd/SKILL.md",
+      "description": "Build secure, repeatable CI/CD and deployment workflows."
+    },
+    {
+      "name": "linux-cli-engineering",
+      "category": "cli-automation",
+      "path": "skills/cli-automation/linux-cli-engineering/SKILL.md",
+      "description": "Create robust Linux and Termux command-line tools and scripts."
+    },
+    {
+      "name": "technical-documentation",
+      "category": "documentation",
+      "path": "skills/documentation/technical-documentation/SKILL.md",
+      "description": "Write accurate, task-oriented developer and operator documentation."
+    }
+  ]
 }
